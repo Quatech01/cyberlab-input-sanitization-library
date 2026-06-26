@@ -1,0 +1,9 @@
+{
+  "name": "input-sanitization-library-tests",
+  "version": "1.0.0",
+  "description": "Test suite for the input sanitization library demo",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "author": "Uchechukwu Odoemelam"
+}

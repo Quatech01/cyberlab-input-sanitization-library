@@ -1,0 +1,10 @@
+{
+  "name": "input-sanitization-library-tool",
+  "version": "1.0.0",
+  "description": "Scanner that probes endpoints for XSS, path traversal, and command injection vulnerabilities",
+  "main": "index.js",
+  "scripts": {
+    "scan": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam"
+}
